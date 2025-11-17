@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Animations untuk Loading Screen */
+@keyframes progress {
+  0% { 
+    transform: translateX(-100%); 
+  }
+  50% {
+    transform: translateX(0%);
+  }
+  100% { 
+    transform: translateX(100%); 
+  }
+}
+
+.animate-progress {
+  animation: progress 2s ease-in-out infinite;
+}
+
+/* Smooth transitions */
+* {
+  transition: all 0.2s ease-in-out;
+}
+/* SweetAlert Custom Styles */
+.swal2-popup {
+  border-radius: 1rem !important;
+  font-family: 'Inter', sans-serif !important;
+}
+
+.swal2-title {
+  font-size: 1.5rem !important;
+  font-weight: 600 !important;
+}
+
+.swal2-confirm {
+  border-radius: 0.75rem !important;
+  padding: 0.75rem 2rem !important;
+  font-weight: 600 !important;
+}
